@@ -1,0 +1,140 @@
+{
+ "version": 3,
+ "areas_status": "final",
+ "source_ar": "المساحات مقاسة من مخطط المطوّر المنشور",
+ "source_en": "room areas measured from the published developer's drawing",
+ "building": {
+  "id": "e5",
+  "label_ar": "عمارة E5",
+  "label_en": "Building E5",
+  "blockCount": 6,
+  "blocksComplete": false,
+  "blocks": [
+   {
+    "id": "E2-F1",
+    "label_ar": "بلوك E2-F1",
+    "label_en": "Block E2-F1"
+   }
+  ],
+  "storeyLabel_ar": "الدور النموذجي",
+  "storeyLabel_en": "typical floor",
+  "floors": null,
+  "arrangementNote_ar": "الشقة نفسها من مخطط المطوّر. ترتيب الشقق على الدور تمثيل من عندنا، مش من المطوّر.",
+  "arrangementNote_en": "The flats are the developer's printed layouts. Their arrangement on this floor is our representation, not the developer's.",
+  "numberingNote_ar": "أرقام البلوكات على الرسمة مختلفة عن أرقام الكولور كي في البروشور، وبنعرض الاتنين زي ما هما مكتوبين.",
+  "numberingNote_en": "The block numbers on the plan and the colour-key numbers in the brochure are two different numbering systems; both are shown as printed."
+ },
+ "current": {
+  "type": "3bs",
+  "block": "E2-F1"
+ },
+ "types": [
+  {
+   "id": "3bs",
+   "name_ar": "3 غرف نوم",
+   "name_en": "3 bed",
+   "total_m2": 112.16,
+   "gross_m2": 120.77,
+   "has_interiors": true,
+   "modelled": true,
+   "measured": true,
+   "rooms": [
+    {
+     "id": "01",
+     "name_ar": "مدخل",
+     "name_en": "entrance hall",
+     "area_m2": 9.35,
+     "has_view": false
+    },
+    {
+     "id": "02",
+     "name_ar": "معيشة وسفرة",
+     "name_en": "living and dining",
+     "area_m2": 26.79,
+     "has_view": true
+    },
+    {
+     "id": "03",
+     "name_ar": "غرفة نوم رئيسية",
+     "name_en": "master bedroom",
+     "area_m2": 15.36,
+     "has_view": true
+    },
+    {
+     "id": "04",
+     "name_ar": "غرفة ملابس رئيسية",
+     "name_en": "master wardrobe",
+     "area_m2": 4.35,
+     "has_view": false
+    },
+    {
+     "id": "05",
+     "name_ar": "حمام رئيسي",
+     "name_en": "master bathroom",
+     "area_m2": 4.24,
+     "has_view": false
+    },
+    {
+     "id": "06",
+     "name_ar": "غرفة نوم 2",
+     "name_en": "bedroom 2",
+     "area_m2": 14.29,
+     "has_view": false
+    },
+    {
+     "id": "07",
+     "name_ar": "غرفة نوم 3",
+     "name_en": "bedroom 3",
+     "area_m2": 11.43,
+     "has_view": false
+    },
+    {
+     "id": "08",
+     "name_ar": "حمام 2",
+     "name_en": "bathroom 2",
+     "area_m2": 4.99,
+     "has_view": false
+    },
+    {
+     "id": "09",
+     "name_ar": "حمام ضيوف",
+     "name_en": "guest toilet",
+     "area_m2": 2.82,
+     "has_view": false
+    },
+    {
+     "id": "10",
+     "name_ar": "مطبخ",
+     "name_en": "kitchen",
+     "area_m2": 4.9,
+     "has_view": true
+    },
+    {
+     "id": "11",
+     "name_ar": "تراس",
+     "name_en": "terrace",
+     "area_m2": 8.13,
+     "has_view": false
+    },
+    {
+     "id": "12",
+     "name_ar": "ممر",
+     "name_en": "corridor",
+     "area_m2": 5.51,
+     "has_view": false
+    }
+   ]
+  },
+  {
+   "id": "3be",
+   "name_ar": "3 غرف نوم إكزكيوتيف",
+   "name_en": "3 bed executive",
+   "total_m2": null,
+   "has_interiors": false,
+   "modelled": false,
+   "measured": false,
+   "roomsKnown": false,
+   "rooms": []
+  }
+ ]
+}
