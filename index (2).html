@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>زد ويست · عمارة E5</title>
+<style>
+  :root{
+    --ink:#f3f0ea; --ink-2:#b8b3a9; --ink-3:#7e7a72;
+    --bg:#0a0b0d; --line:rgba(243,240,234,.14); --accent:#c9a86a;
+    --sans:"SF Arabic","Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+  .hero{position:fixed;inset:0;overflow:hidden}
+  .hero img{width:100%;height:100%;object-fit:cover;display:block;
+    transform:scale(1.02);animation:drift 26s ease-out forwards}
+  @keyframes drift{to{transform:scale(1.09)}}
+  .hero::after{content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(64% 40% at 100% 0%,rgba(8,9,11,.92) 0%,rgba(8,9,11,.62) 42%,rgba(8,9,11,0) 74%),
+      linear-gradient(to top,rgba(8,9,11,.94) 0%,rgba(8,9,11,.55) 34%,rgba(8,9,11,.12) 62%,rgba(8,9,11,.42) 100%),
+      linear-gradient(to left,rgba(8,9,11,.72),rgba(8,9,11,0) 58%)}
+  .page{position:relative;z-index:2;min-height:100%;display:grid;
+    grid-template-rows:auto 1fr auto;gap:clamp(20px,4vh,40px);
+    padding:clamp(18px,3vw,32px) clamp(18px,3.4vw,44px) clamp(20px,3.2vw,36px)}
+  .top{display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+    background:linear-gradient(to left,rgba(8,9,11,.88) 0%,rgba(8,9,11,.66) 38%,rgba(8,9,11,0) 68%);
+    margin:calc(-1 * clamp(18px,3vw,32px)) calc(-1 * clamp(18px,3.4vw,44px)) 0;
+    padding:clamp(18px,3vw,32px) clamp(18px,3.4vw,44px)}
+  .mark{font-size:clamp(15px,1.5vw,18px);font-weight:600;letter-spacing:0}
+  .mark span{color:var(--ink-2);font-weight:400}
+  .mono{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#d6d1c6;text-shadow:0 1px 2px rgba(0,0,0,.55)}
+  .mid{display:flex;align-items:flex-end}
+  .title{max-width:22ch}
+  .title h1{margin:0 0 10px;font-size:clamp(30px,5.6vw,58px);font-weight:600;line-height:1.06;letter-spacing:-.015em}
+  .title p{margin:0;font-size:13.5px;line-height:1.8;color:var(--ink-2);max-width:46ch}
+  .foot{display:grid;gap:16px}
+  .rooms{border-top:1px solid var(--line)}
+  .room{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px;
+    padding:14px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;
+    transition:background .2s ease,padding .2s ease}
+  .room:hover,.room:focus-visible{background:rgba(201,168,106,.07);outline:none;padding-inline:10px}
+  .room .n{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:.08em}
+  .room .nm{font-size:15px}
+  .room .nm em{display:block;font-style:normal;font-family:var(--mono);font-size:11px;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-top:3px}
+  .room .go{font-family:var(--mono);font-size:11px;color:var(--ink-3);transition:color .2s}
+  .room:hover .go{color:var(--accent)}
+  .note{display:grid;gap:9px;max-width:54ch;margin:0}
+  .note p{margin:0;font-size:12px;line-height:1.85;color:#a9a49a;text-align:right;text-wrap:pretty}
+  .note .en{font-size:12px;line-height:1.75;color:#8f8a80}
+  .reveal{opacity:0;animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+  .d1{animation-delay:.05s}.d2{animation-delay:.18s}.d3{animation-delay:.3s}.d4{animation-delay:.42s}
+  @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.hero img,.reveal{animation:none;opacity:1;transform:none}}
+  @media (max-width:520px){
+    .top .mono{display:none}
+    .title h1{font-size:30px}
+    .room{padding:11px 2px}
+    .note{max-width:44ch;gap:0}
+    .note p{font-size:11px;line-height:1.7}
+    .note .en{display:none}
+    .foot{gap:12px}
+    .page{gap:16px}
+  }
+</style>
+<link rel="stylesheet" href="zt/assistant.css">
+</head>
+<body>
+<div class="hero" aria-hidden="true"><img src="e5-screen.png" alt=""></div>
+<main class="page">
+  <div class="top reveal d1">
+    <div class="mark">زد ويست · عمارة <span>E5</span></div>
+    <div class="mono">zed west · e5 · 3 bed standard</div>
+  </div>
+
+  <div class="mid">
+    <div class="title reveal d2">
+      <h1>اختار الشقة</h1>
+      <p>دور نموذجي في عمارة E5. اختار نافذة وادخل، وامشي في الغرفة من المتصفح.</p>
+    </div>
+  </div>
+
+  <div class="foot">
+    <nav class="rooms reveal d3" aria-label="الغرف">
+      <a class="room" href="room.html?r=02">
+        <span class="n">02</span>
+        <span class="nm">المعيشة والسفرة<em>living &amp; dining</em></span>
+        <span class="go">دخول ←</span>
+      </a>
+      <a class="room" href="room.html?r=03">
+        <span class="n">03</span>
+        <span class="nm">غرفة نوم رئيسية<em>master bedroom</em></span>
+        <span class="go">دخول ←</span>
+      </a>
+      <a class="room" href="room.html?r=10">
+        <span class="n">10</span>
+        <span class="nm">المطبخ<em>kitchen</em></span>
+        <span class="go">دخول ←</span>
+      </a>
+    </nav>
+    <div class="note reveal d4">
+      <p class="ar" dir="rtl" lang="ar" id="fnAr">المساحات بتتظبط على مخطط المطوّر المنشور دلوقتي، ومش بنعرض رقم قبل ما يتأكد. الشقة غير مستطيلة، فمساحة الغرف الصافية وأي مساحة معلنة ما بيتساووش بالحساب، والفرق حوائط. المشاهد الداخلية تمثيل للوحدة وليست صورًا للمطوّر.</p>
+      <p class="en" dir="ltr" lang="en" id="fnEn">Areas are being checked against the published developer's plan, so no figure is shown until it is confirmed. The flat is stepped, so net room area and any stated area will not reconcile by arithmetic; the difference is walls. Interior views are a representation.</p>
+    </div>
+  </div>
+</main>
+<script src="zt/tour-adapter.js"></script>
+<script src="zt/brain.js"></script>
+<script src="zt/panel.js"></script>
+<script>
+/* the footnote's numbers, when there are any, come from zt/unit.json via the adapter */
+(function(){
+  var A=window.ZATour; if(!A) return;
+  function f(){
+    var a=document.getElementById('fnAr'), e=document.getElementById('fnEn');
+    if(a) a.textContent=A.footnote('ar');
+    if(e) e.textContent=A.footnote('en');
+  }
+  if(A.ready&&A.ready.then) A.ready.then(f).catch(f); else f();
+})();
+</script>
+
+<style>
+/* honest label: this build is ours, not the developer's, and it says so on every screen */
+.zvs-tag{position:fixed;z-index:44;left:10px;top:calc(env(safe-area-inset-top) + 8px);
+  display:inline-flex;gap:6px;align-items:baseline;font-size:9px;line-height:1.3;color:rgba(255,255,255,.55);
+  background:rgba(8,9,11,.5);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:3px 8px;
+  pointer-events:none;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.zvs-tag .e{font-size:8px;color:rgba(255,255,255,.42);direction:ltr}
+</style>
+<div class="zvs-tag"><span dir="rtl" lang="ar">نموذج تجريبي من the5vs</span><span class="e" dir="ltr" lang="en">demo build by the5vs</span></div>
+</body>
+</html>
